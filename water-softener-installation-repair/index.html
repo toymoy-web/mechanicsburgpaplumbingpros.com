@@ -41,6 +41,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .leadsmart-intake > :last-child { margin-block-end: 0; }
 </style>
 
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -80,15 +85,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="page-photo-wrap"><img alt="Water Softener Installation &amp; Repair in Mechanicsburg, PA in Mechanicsburg, PA" class="page-photo" height="500" loading="lazy" src="/assets/img/pages/water-softener-installation-repair.webp" width="1200"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
 <h2 id="leadsmart-intake-brand-title">Water softener label</h2>
 <p>Aquasure and Whirlpool are examples of softener brands. State whether you are adding a softener or asking about a unit already installed, and tell us the label if you can read it.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+17173499373">Call (717) 349-9373</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <p>Hard water is close to universal across Mechanicsburg and the wider Cumberland Valley, drawn from a limestone-rich aquifer.</p>
 <p>It leaves mineral scale on fixtures, shortens water heater life, and makes soap and detergent noticeably less effective than they would be on a softer supply. A softener system fixes that at the source, but only if it is sized correctly for the home's actual water hardness and household size, which is where a lot of underperforming systems went wrong from the start.</p>

@@ -41,6 +41,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .leadsmart-intake > :last-child { margin-block-end: 0; }
 </style>
 
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -80,15 +85,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="page-photo-wrap"><img alt="Gas Line Installation &amp; Repair in Mechanicsburg, PA in Mechanicsburg, PA" class="page-photo" height="500" loading="lazy" src="/assets/img/pages/gas-line-installation-repair.webp" width="1200"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-a0" aria-labelledby="leadsmart-intake-a0-title">
 <h2 id="leadsmart-intake-a0-title">Gas line installation, repair and appliance connections</h2>
 <p>For planned gas plumbing, call about gas line installation, repair, replacement or professional leak detection. Say if the new connection is for a stove, dryer, outdoor grill, fireplace, pool heater or generator. If you smell gas or suspect an active leak, leave immediately and call your gas utility or emergency services from a safe location. Do not call to schedule plumbing work from inside.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Planning gas-line work?</strong><p class="body-dispatch-text">Tell us whether this is a new connection, relocation or other planned work.</p></div><a class="body-dispatch-call" href="tel:+17173499373">Call (717) 349-9373</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <p>Any suspected gas leak is a leave-the-house-and-call situation, not a wait-and-see one.</p>
 <p>Beyond emergency response, gas line work covers new appliance hookups, line extensions for additions like an outdoor kitchen or fire pit, and repair of aging lines in Mechanicsburg's older housing stock. Every gas line job, new or repaired, gets pressure-tested before being put into service, since a line that looks fine visually can still have a slow leak at a fitting.</p>

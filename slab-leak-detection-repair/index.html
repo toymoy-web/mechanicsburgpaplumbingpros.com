@@ -41,6 +41,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .leadsmart-intake > :last-child { margin-block-end: 0; }
 </style>
 
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -80,15 +85,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="page-photo-wrap"><img alt="Slab Leak Detection &amp; Repair in Mechanicsburg, PA in Mechanicsburg, PA" class="page-photo" height="500" loading="lazy" src="/assets/img/pages/slab-leak-detection-repair.webp" width="1200"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-l0" aria-labelledby="leadsmart-intake-l0-title">
 <h2 id="leadsmart-intake-l0-title">Slab leak detection and urgent repair</h2>
 <p>Call about slab leak detection, a known slab leak repair, or an emergency leak that is still spreading. Mention a warm patch underfoot, a sudden high water bill or a growing damp spot. Finding the line and choosing how to repair or reroute it are separate steps.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Suspect a leak under the floor?</strong><p class="body-dispatch-text">Describe the damp spot, warm patch or sound you noticed and when it started.</p></div><a class="body-dispatch-call" href="tel:+17173499373">Call (717) 349-9373</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <p>A slab leak in a Mechanicsburg home usually shows up as a warm patch on the floor.</p>
 <p>Other signs include a section of carpet that stays damp for no clear reason, or a water bill that keeps climbing with no visible source. It is a slow failure in a water line running under the concrete foundation, and it needs to be located precisely before any concrete gets opened up. Guessing at the location and breaking concrete on a hunch is the single most avoidable cost in this kind of repair.</p>
